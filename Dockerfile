@@ -10,6 +10,12 @@ RUN corepack enable
 
 FROM base AS builder
 
+
+FROM ghcr.io/viren070/aiostreams:latest
+
+EXPOSE 3000
+
+
 WORKDIR /build
 
 # Build toolchain for native addons that lack prebuilt binaries on this platform,
